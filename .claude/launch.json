@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "library-dev",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["app.py", "--port", "5484", "--db", "data/dev.db", "--no-browser"],
+      "port": 5484
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# 数据库、会话密钥都在 data/ 里，不进版本库
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
